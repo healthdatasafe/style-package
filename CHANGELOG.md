@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Changed
+- CI: a GitHub Actions workflow runs `npm ci` and `npm test` (the contrast check) on every PR and on `main`. No
+  package change.
 - `npm test` also checks `destructive` as text on background (passes) and on muted, where it is under 4.5:1 in every
   palette (4.1 to 4.4:1): kept as a known, by-design exception, since red text on a muted surface takes
   `--hds-destructive-text`. README says so. No token changes.
